@@ -1,4 +1,6 @@
-# endstep-replay-tools
+# am-i-unlucky
+
+*Spoiler: probably not. But your replays can tell you a lot more than that.*
 
 Python tools to analyse **your own** [Endstep](https://endstep.cc) replays:
 turn your games into readable logs, a game-by-game table and a handful of
@@ -40,8 +42,8 @@ included** – you bring your own replays, and nothing leaves your computer.
 ## Quick start
 
 ```bash
-git clone https://github.com/mszymalski/endstep-replay-tools.git
-cd endstep-replay-tools
+git clone https://github.com/mszymalski/am-i-unlucky.git
+cd am-i-unlucky
 
 # put your downloaded replays in a folder, e.g. replays/
 python scripts/games.py replays/ -o games.json      # build the game table
