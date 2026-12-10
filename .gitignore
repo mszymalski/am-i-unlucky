@@ -1,0 +1,11 @@
+# your own data – never commit
+replays/
+*.esreplay
+*.jsonl.gz
+*.jsonl
+games.json
+logs/
+charts/
+__pycache__/
+*.pyc
+.DS_Store
